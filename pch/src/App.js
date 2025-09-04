@@ -1,17 +1,21 @@
-import logo from './logo.svg';
 import './App.css';
+import PchClassComp from './components/PchClassComp';
+import PchFuncComp from './components/PchFuncComp';
+import PchJsxExpression from './components/PchJsxExpression';
 
 function App() {
   return (
-    <div className="container">
-      <h1>Thông tin sinh viên</h1>
-      <hr />
-      <div className="alert alert-danger">
-        <p>Mã sinh viên: 2210900101</p>
-        <p>Họ và tên: Phạm Công Hiếu</p>
-        <p>Email: phamhieu13062001@gmail.com</p>
-        <p>Phone: 0879779103</p>
-      </div>
+    <div className="container border">
+        <h1>Làm việc với các thành phần cơ bản trong ReactJs</h1>
+        <hr/>
+        <PchJsxExpression />
+
+        <PchFuncComp />
+        <PchFuncComp name="Công Hiếu" age="18"></PchFuncComp>
+
+        <PchClassComp ></PchClassComp>
+        <PchClassComp fullName="Phạm Công Hiếu" company="FitNTU" />
+        <PchClassComp fullName="Cong Hieu" company="K22CNTx" />
     </div>
   );
 }
